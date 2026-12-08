@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "986936616957",
+    "firebase_url": "https://kurs01-8eb43-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "kurs01-8eb43",
+    "storage_bucket": "kurs01-8eb43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986936616957:android:3a4592ebdc5c0fc6521b94",
+        "android_client_info": {
+          "package_name": "com.kamilsak.kurs01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3iaFReV6_vGclKl_hLv6CAGyRuE_Sf9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986936616957:android:36955e420945e30c521b94",
+        "android_client_info": {
+          "package_name": "com.kamilsak.mtskkursu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3iaFReV6_vGclKl_hLv6CAGyRuE_Sf9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

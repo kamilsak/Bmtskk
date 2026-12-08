@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MTSK Kursu</string>
+
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="giris">Giriş Yapın</string>
+    <string name="e_posta">e-posta</string>
+    <string name="sifre">şifre</string>
+    <string name="telefon_numaran_z_giriniz">Telefon numaranızı giriniz</string>
+    <string name="dogrula">Doğrula</string>
+    <string name="sms_kodunu_giriniz">SMS Kodunu giriniz</string>
+    <string name="giri_yapmak_i_in_telefon_n_numaran_z_giriniz">Giriş yapmak için telefon \n numaranızı giriniz.</string>
+    <string name="ho_geld_n_z">HOŞ GELDİNİZ...!</string>
+
+    <string name="logo_desc">Uygulama Logosu</string>
+    <string name="phone_hint">Telefon Numaranız</string>
+    <string name="login">Giriş Yap</string>
+    <string name="instruction">Telefon numaranızla giriş yapınız</string>
+    <string name="sms_input">SMS Kodunu giriniz</string>
+    <string name="sms_dogrula">Doğrula</string>
+    <string name="tc_no">TC No : </string>
+    <string name="sayin">Sayın : </string>
+    <string name="sinav_turu">Sınav Türü</string>
+    <string name="mtsk_esinav_sorulari">MTSK ESINAV SORULARI</string>
+    <string name="aciklama_next">ileri</string>
+    <string name="aciklama_prev">geri</string>
+</resources>

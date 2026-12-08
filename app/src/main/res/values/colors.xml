@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#FFA500</color>
+    <color name="black">#000000</color>
+    <color name="deneme_sinav_background">#2E3740</color>
+    <color name="sinav_ust_banner">#E6E6E6</color>
+    <color name="pembe_yazi">#e4448a</color>
+    <color name="sinav_suresi_doldu_background">#ffeff6</color>
+    <color name="transparan">#00FDFDFD</color>
+    <color name="blue">#0950F4</color>
+
+
+    <color name="colorPrimary">#FFA500</color> <!-- Turuncu -->
+    <color name="colorPrimaryDark">#E64A19</color> <!-- Koyu Turuncu -->
+    <color name="colorAccent">#FF5722</color>
+    <color name="gray">#757575</color>
+
+
+    <color name="dogru_sik">#4CAF50</color> <!-- yeşil -->
+    <color name="dogru_sik_inceleme">#BDBDBD</color> <!-- gri -->
+    <color name="secili_sik">#2196F3</color> <!-- mavi (seçim yapıldığında) -->
+    <color name="default_sik">#FFFFFF</color> <!-- beyaz -->
+
+</resources>

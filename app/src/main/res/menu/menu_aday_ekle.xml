@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_save"
+        android:title="Kaydet"
+        android:icon="@drawable/baseline_save_24"
+        android:orderInCategory="2"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_iptal"
+        android:title="İptal"
+        android:icon="@drawable/outline_close_24"
+        android:orderInCategory="3"
+        app:showAsAction="ifRoom|withText" />
+    <item
+        android:id="@+id/action_search"
+        android:title="Ara"
+        android:icon="@drawable/outline_search_24"
+        android:orderInCategory="1"
+        app:showAsAction="always|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+</menu>
